@@ -1,7 +1,9 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## Protokol HTTP
+## Úvod
+
+### Protokol HTTP
 - https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
 - Způsob komunikace mezi klientem a webovým serverem pro přenos informací, souborů, dat, dokumentů na základě principu dotaz-odpověď.
 - Klient je např. webový prohlížeč, počítačový program, mobilní aplikace, ...
@@ -12,24 +14,13 @@
 
 ![image](https://github.com/user-attachments/assets/b279cbdd-b440-4144-a1e5-48b416e63609)
 
+### HTTP server
+- připojte se na server eso.vse.cz
+- do kořenového adresáře vytvořte složku `cv01` a nahrajte tam nějaký soubor (.txt, .jpg, .png, .html, ...)
+- tento soubor si stáhněte pomocí URL odkazu v internetovém prohlížeči Google Chrome
+- otevřete konzoli Google Chrome (F12) a sledujte Request/Response
 
-## HTML
-- HyperText Markup Language
-- značkovací jazyk pro tvorbu webových stránek, tj. HTML dokumentů
-- obsah stránky anotujeme pomocí HTML značek (HTML tagů), tím mu dáváme význam a vytváříme jeho strukturu.
-
-## Editor + Prohlížeč
-- vytvořte složku a pojmenujte ji vaším `xname`
-- tuto složku otevřete v editoru zdrojového kódu
-- vedle editoru si spusťte prohlížeč, abyste viděli náhled vaší stránky
-
-## První HTML soubor
-- v editoru si vytvořte složku `cv01`
-- ve složce `cv01` si vytvořte soubor `index.html` (HTML soubor má příponu `.html`, zobrazení přípony souboru ve Windows si nastavte v nastavení složek)
-- `index.html` je naše domovská stránka
-- tento soubor otevřete v prohlížeči
-
-## Doporučená struktura složek na cvičeních i na serveru eso
+### Doporučená struktura složek na cvičeních i na serveru eso
 ```
 \-- xname
     \-- cv01/   # LAB01
@@ -39,7 +30,25 @@
     ...
 ```
 
-## Typická struktura statického webu
+## Tvorba webového obsahu
+
+### Jazyk HTML
+- HyperText Markup Language
+- značkovací jazyk pro tvorbu webových stránek, tj. HTML dokumentů
+- obsah stránky anotujeme pomocí HTML značek (HTML tagů), tím mu dáváme význam a vytváříme jeho strukturu.
+
+### Editor + Prohlížeč
+- vytvořte složku a pojmenujte ji vaším `xname`
+- tuto složku otevřete v editoru zdrojového kódu
+- vedle editoru si spusťte prohlížeč, abyste viděli náhled vaší stránky
+
+### První HTML soubor
+- v editoru si vytvořte složku `cv01`
+- ve složce `cv01` si vytvořte soubor `index.html` (HTML soubor má příponu `.html`, zobrazení přípony souboru ve Windows si nastavte v nastavení složek)
+- `index.html` je naše domovská stránka
+- tento soubor otevřete v prohlížeči
+
+### Typická struktura statického webu
 ```
 \-- (kořen webu)
     \-- about-us/
@@ -64,24 +73,26 @@
     |-- index.html
 ```
 
-## Jak na hezčí odkazy (clean URL, tj. bez přípony .html)
+### Jak na hezčí odkazy (clean URL, tj. bez přípony .html)
 - Vytvoříme složku (s požadovaným názvem stránky - bez diakritiky) a do ní dáme soubor `index.html` - toto platí pro všechny stránky
 - odkaz na tuto stránku bude ceska k této složce
 
-## DOCTYPE
+## Základní pojmy v HTML
+
+### DOCTYPE
 - deklarace typu dokumentu - říká, jaký [Document Type Declaration/Definition - DTD](https://www.w3schools.com/html/html_basic.asp) se má používat
 - DTD obsahuje popis syntaxe a výčet validních tagů
 - říká user-agentovi (prohlížeč, roboti, ...), jak si stránku má interpretovat
 - HTML5, HTML 4.01 Strict, XHTML 1.0 Strict - **dnes už pouze HTML5**
 - https://www.w3schools.com/tags/tag_doctype.asp
 
-## Tagy vs elementy vs text
+### Tagy vs elementy vs text
 - element je každý jednotlivý prvek na stránce, webová stránka se skládá z elementů
 - elementy se vytvářejí pomocí tagů
 - elementy mohou obsahovat text
 - elementy mohou obsahovat vnořené elementy - pokud jde o párový tag
 
-## Párový vs nepárový tag
+### Párový vs nepárový tag
 - párový tag má vždy dvě části (vyskytují se ve dvojicích): začínající (opening) tag a ukončovací (closing) tag
 ```html
 <tag>        </tag>
@@ -95,13 +106,13 @@ opening tag     |
 <tag>
 ```
 
-## Komentáře
+### Komentáře
 - prohlížeče je ignorují a nijak neinterpretují
 ```html
 <!-- toto je komentář -->
 ```
 
-## Atribut
+### Atribut
 - do tagu lze psát další informace, které se nezobrazí v prohlížeči
 - skládá se z názvu atributu a jeho hodnoty (klíč - hodnota)
 - každý tag má nějaké povolené atributy, které se nějakým způsobem interpretují v prohlížeči
@@ -111,7 +122,7 @@ opening tag     |
 <tag atribut="hodnota"></tag>
 ```
 
-## Vnoření elementů
+### Vnoření elementů
 - pro každou hlubší úroveň přidáme indentaci v počtu 2 mezer nebo 4 mezer 
 - dodržet stejnou velikost indentace všude v dokumentu a pokud možno i v rámci celého vašeho webu!
 ```html
@@ -125,7 +136,7 @@ opening tag     |
 </tag1>
 ```
 
-## HTML5 tagy
+### HTML5 tagy
 - viz https://www.w3schools.com/tags/
 - často používané tagy:
 ```html
@@ -168,7 +179,7 @@ opening tag     |
 ...
 ```
 
-## Základní struktura HTML5
+### Základní struktura HTML5
 ```html
 <!DOCTYPE html>
 <html>
@@ -181,7 +192,7 @@ opening tag     |
 </html>
 ```
 
-## Struktura HTML dokumentu je stromová
+### Struktura HTML dokumentu je stromová
 ![image](https://user-images.githubusercontent.com/20724910/94988485-cb944c80-056d-11eb-82fc-56d87ffb2d2d.png)
 ```html
 <html>
@@ -198,7 +209,7 @@ opening tag     |
 </html>
 ```
 
-## Blokový vs inline tag (defaultní zobrazení)
+### Blokový vs inline tag (defaultní zobrazení)
 - Blokový tag zabírá celou šířku stránky nebo řádku
 - začíná na novém řádku, např.
 ```html
@@ -209,12 +220,12 @@ opening tag     |
 ```html
 <strong>, <em>, <a>, <img>, <button>
 ```
-- Ověřte si v konzoli (Chrome) F12
+- Ověřte si v konzoli (Google Chrome) F12
 
 ![image](https://user-images.githubusercontent.com/20724910/95195233-8e7ec300-07d6-11eb-9219-e3d1a839c7a8.png)
 
 
-## Sémantické tagy
+### Sémantické tagy
 - názvy těchto tagů nesou význam a tím dává obsahu význam
 - https://www.w3schools.com/html/html5_semantic_elements.asp
 ```html
@@ -223,22 +234,24 @@ opening tag     |
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/1937b445-fb6a-4aed-a51e-554c810d6327)
 
-## Sémantická struktura stránky
+### Sémantická struktura stránky
 - použití sémantických tagů pro vytváření struktury webu podle
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/1443f407-ecb3-4316-86f6-7bedd0f0ade1)
 
-## Validace stránek a oprava chyb
+### Validace stránek a oprava chyb
 - HTML validator - https://validator.w3.org/
 - [Plugin pro VS Code](https://github.com/nvbach91/4IZ268-2025-2026-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VS-Code)
 
-## Statický web s více stránkami
+## Obsah webu
+
+### Statický web s více stránkami
 - Statický web je web, jehož stránky jsou statické HTML soubory
 - Web se skládá z více stránek, každá stránka by měla zobrazovat svůj vlastní obsah
 - Každý web má svou vlastní strukturu stránek
 - Web musí být provázán navigací (viz dále)
 
-## Typy stránek podle obsahu
+### Typy stránek podle obsahu
 - každý web by měl mít domovskou stránku, který leží v kořenu webu
 - typy stránek v případě firemního webu jsou např.:
   - o nás
@@ -249,7 +262,7 @@ opening tag     |
   - obchodní podmínky
   - sponzoři
 
-## Struktura webu je také stromová
+### Struktura webu je také stromová
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/2f5230d8-c1f4-47c7-998a-fc406781d5eb)
 
@@ -265,7 +278,7 @@ opening tag     |
 - https://eso.vse.cz/~xname/about/sponsors/
 - ...
 
-## Odkazy a přesměrování
+### Odkazy a přesměrování
 - použití tagu `<a>` (anchor - kotva) a atributu `href` a `target`
 - pomocí tohoto tagu vytváříme navigaci pro náš web nebo odkazy na jiný web
 ```html
@@ -284,13 +297,13 @@ opening tag     |
 <a href="../../2020-09-26">Odkaz stránku 2020-09-26 v adresáři, který se nachází o dva stupně výše</a>
 ```
 
-## Absolutní odkazy vs relativní odkazy
+### Absolutní odkazy vs relativní odkazy
 - absolutní odkazy obsahuje celou adresu protokol + doména + cesta
 - relativní odkazy obsahuje cestu k jiné stránce v rámci webu
 - je potřeba dbát na kontext, tj. to že vám funguje lokálně neznamená, že bude fungovat i na serveru
 - proto je nejbezpečnější používat relativní odkazy - tím zajistíme funkčnost webu v případě migrace na jiný server
 
-## Souborový systém statického webu
+### Souborový systém statického webu
 ```
 cvXX/
 │   index.html
@@ -349,7 +362,7 @@ cvXX/
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/d599531e-3b96-427a-9d28-b580d1102c05)
 
 
-## Navigace v souborovém systému vs. navigace ve stromové struktuře webu
+### Navigace v souborovém systému vs. navigace ve stromové struktuře webu
 - tvorba cest k souborům a složkám
   - `.` znamená aktuální adresář
   - `..` znamená adresář nad aktuálním adresářem
@@ -377,7 +390,7 @@ cvXX/
   - `../2020/01.jpg`
   - `/about/team/leadership/`
 
-## Navigace webu
+### Navigace webu
 - Jedná se o seznam navigačních odkazů, který je umístěn v záhlaví nebo menu každé stránky
 - Použijeme sémantický tag `<nav>`
 ```html
@@ -415,7 +428,9 @@ cvXX/
 ```
 - Je patrné, že relativní odkazy v navigaci se mohou lišit v závislosti na tom, na které stránce se navigace nachází
 
-## Nastavení lokálního serveru pro usnadnění vývoje
+## Nástroje pro tvorbu webu
+
+### Nastavení lokálního serveru pro usnadnění vývoje
 - Instalace pluginů ve VS Code:
 
 ![image](https://user-images.githubusercontent.com/20724910/65823070-9e70d800-e24f-11e9-9f8d-8c1c0f39788e.png)
@@ -428,13 +443,15 @@ cvXX/
     - první část URL cesty představuje kořenový adresář ve VS Code
     - pro zastavení serveru vyberte `Stop Live Server`
 
-## Automatické formátování zdrojového kódu HTML ve VS Code
+### Automatické formátování zdrojového kódu HTML ve VS Code
 - `Alt + Shift + F` nebo pravý klik + vybrat `Format Document`
 
-## Automatická kontrola chyb při psaní HTML on-the-fly
+### Automatická kontrola chyb při psaní HTML on-the-fly
 - [Návod](https://github.com/nvbach91/4IZ268-2025-2026-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VS-Code)
 
-## Metadata
+## Další části HTML
+
+### Metadata
 - data o datech, data popisující o čem je stránka
 - nebudou nijak zobrazeny na stránce
 - typy metadat: autor, klíčová slova, popis, verze, ...
@@ -466,13 +483,13 @@ cvXX/
 </html>
 ```
 
-## Optimalizace obrázků
+### Optimalizace obrázků
 - zmenšování rozměru - např. je nesmyslné používat obrázek 4000x5000 na obrazovce 1366x786
 - pokud má obrázek velké rozměry, v image editoru (Malování) ho zmenšete na max. 1920x1080 a poté ho optimalizujte v kompresoru (bezeztrátová komprese):
   - https://compressjpeg.com
   - https://compresspng.com
 
-## HTML entity
+### HTML entity
 - pro psaní speciálních znaků (a rezervovaných znaků) v HTML dokumentu
 ```
 &nbsp;    no-break-space  mezera
@@ -489,7 +506,7 @@ cvXX/
 ...
 ```
 
-## Navigační odkaz v rámci stránky
+### Navigační odkaz v rámci stránky
 ```html
 <h2 id="chapter-01">Chapter 01</h2>
 
@@ -498,7 +515,7 @@ cvXX/
 <a href="#chapter-01">Jump to Chapter 01</a>
 ```
 
-## E-mailový odkaz
+### E-mailový odkaz
 ```html
 <!-- otevře defaultní mailbox ve Vašem OS a založí nový e-mail určený uvedenému přijemcovi -->
 <a href="mailto:nguv03@vse.cz">Email me!</a>
@@ -510,7 +527,7 @@ cvXX/
 <a href="mailto:nguv03@vse.cz?subject=Hello%20Jim&body=Greetings">Email me!</a>
 ```
 
-## Atributy `id` a `class`
+### Atributy `id` a `class`
 - `id` - unikátní identifikátor elementu
 - `class` - název třídy elementu - pro výběr elementů v CSS
 - používejte smysluplné anglické pojmy, tj. ne `id="x-1"`, `id="x-2"`, ale třeba `id="navigator"`, `id="main-menu"`
