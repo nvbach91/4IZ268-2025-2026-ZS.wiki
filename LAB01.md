@@ -1,7 +1,7 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## Úvod
+## 1) Úvod
 
 ### Protokol HTTP
 - https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
@@ -30,7 +30,7 @@
     ...
 ```
 
-## Tvorba webového obsahu
+## 2) Tvorba webového obsahu
 
 ### Jazyk HTML
 - HyperText Markup Language
@@ -77,7 +77,7 @@
 - Vytvoříme složku (s požadovaným názvem stránky - bez diakritiky) a do ní dáme soubor `index.html` - toto platí pro všechny stránky
 - odkaz na tuto stránku bude ceska k této složce
 
-## Základní pojmy v HTML
+## 3) Základní pojmy v HTML
 
 ### DOCTYPE
 - deklarace typu dokumentu - říká, jaký [Document Type Declaration/Definition - DTD](https://www.w3schools.com/html/html_basic.asp) se má používat
@@ -243,7 +243,7 @@ opening tag     |
 - HTML validator - https://validator.w3.org/
 - [Plugin pro VS Code](https://github.com/nvbach91/4IZ268-2025-2026-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VS-Code)
 
-## Obsah webu
+## 4) Obsah webu
 
 ### Statický web s více stránkami
 - Statický web je web, jehož stránky jsou statické HTML soubory
@@ -428,7 +428,7 @@ cvXX/
 ```
 - Je patrné, že relativní odkazy v navigaci se mohou lišit v závislosti na tom, na které stránce se navigace nachází
 
-## Nástroje pro tvorbu webu
+## 5) Nástroje pro tvorbu webu
 
 ### Nastavení lokálního serveru pro usnadnění vývoje
 - Instalace pluginů ve VS Code:
@@ -449,7 +449,7 @@ cvXX/
 ### Automatická kontrola chyb při psaní HTML on-the-fly
 - [Návod](https://github.com/nvbach91/4IZ268-2025-2026-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VS-Code)
 
-## Další části HTML
+## 6) Další prvky HTML
 
 ### Metadata
 - data o datech, data popisující o čem je stránka
