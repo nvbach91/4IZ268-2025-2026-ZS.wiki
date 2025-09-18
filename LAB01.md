@@ -16,7 +16,8 @@
 
 ### HTTP server
 - připojte se na server eso.vse.cz
-- do kořenového adresáře vytvořte složku `cv01` a nahrajte tam nějaký soubor (.txt, .jpg, .png, .html, ...)
+- do kořenového adresáře Vašeho webového prostoru vytvořte složku `cv01` a nahrajte tam nějaký soubor (.txt, .jpg, .png, .html, ...)
+  - cesta k Vašemu kořenovému adresáři je `/home/httpd/html/users/<XNAME>/` (nebo stačí kliknout na ikonku domeček <img width="27" height="30" alt="image" src="https://github.com/user-attachments/assets/ffeed0b9-5974-4569-b23a-c99f71a56008" /> a pak otevřít symlink `public_html`)
 - tento soubor si stáhněte pomocí URL odkazu v internetovém prohlížeči Google Chrome
 - otevřete konzoli Google Chrome (F12) a sledujte Request/Response
 
