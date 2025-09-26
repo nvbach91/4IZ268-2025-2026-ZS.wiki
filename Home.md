@@ -25,6 +25,7 @@ Materiály viz menu vpravo
 
 ## Organizační věci
 - Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrálky.
+  - body: https://dev.gotake.cz/attendance/#fedcba
 - Konzultační hodiny viz [InSIS](https://insis.vse.cz/auth/lide/clovek.pl?id=115569), pište e-mail předem.
 - Hlavní stránka předmětu viz https://4iz268.github.io
 - Samostudium podle https://github.com/4iz268/cviceni/ + materiály ze cvičení v tomto repozitáři (wiki, zápisky ze cvičení, zadání DÚ).
