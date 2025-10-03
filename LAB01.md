@@ -568,10 +568,10 @@ cvXX/
 - používejte pouze plain HTML5, bez stylu CSS, bez JS
 - nezapomeňte zvalidovat stránky pomocí validátoru - odevzdané stránky nesmějí obsahovat chyby ani warningy
 - nahrát stránky na server eso.vse.cz tak, aby byly dostupné pod odkazy, viz [návod](https://github.com/nvbach91/4IZ268-2025-2026-ZS/wiki#server-esovsecz)
-  - https://eso.vse.cz/~xname/cv01/
-  - https://eso.vse.cz/~xname/cv01/test/
-  - https://eso.vse.cz/~xname/cv01/blog/
-  - https://eso.vse.cz/~xname/cv01/resume/
+  - https://eso.vse.cz/~xname/cv01/ + odkaz na validátor
+  - https://eso.vse.cz/~xname/cv01/test/ + odkaz na validátor
+  - https://eso.vse.cz/~xname/cv01/blog/ + odkaz na validátor
+  - https://eso.vse.cz/~xname/cv01/resume/ + odkaz na validátor
 - otestovat funkčnost webu jeho zobrazením a proklikem
 - vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2025-2026-ZS/issues/
 
