@@ -122,6 +122,10 @@ registrationForm.addEventListener('submit', () => {
   const formData = new FormData(registrationForm);
   const data = Object.fromEntries(formData);
   console.log(data);
+  // also possible to get each value
+  const email = formData.get('email');
+  const name = formData.get('name');
+  const password = formData.get('password');
 });
 // {
 //   email: '...',
