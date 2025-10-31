@@ -212,7 +212,7 @@ try {
   } catch (err) {
     console.error(err);
   }
-  // using axios
+  // using axios library
   try {
     const resp = await axios.get('https://jsonplaceholder.typicode.com/users');
     console.log(resp.data);
