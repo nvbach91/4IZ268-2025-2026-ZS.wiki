@@ -8,16 +8,7 @@ https://learn.jquery.com/
 - start
 ```html
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-```
-```js
-const init = () => {
-  // initialize app
-  // start scripting
-  const someLocalVariable = 0;
-  // do stuff with the DOM
-  // call some ajax requests...
-};
-$(document).ready(init);
+<script src="./js/main.js" defer></script>
 ```
 - differences compared to modern JS
 ```js
