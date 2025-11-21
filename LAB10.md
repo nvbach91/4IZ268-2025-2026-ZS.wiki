@@ -65,7 +65,7 @@ console.log(someVariable);
 ```html
 <body>
   <!-- ... -->
-  <script src="./js/main.js">
+  <script type="module" src="./js/main.js">
 </body>
 ```
 
