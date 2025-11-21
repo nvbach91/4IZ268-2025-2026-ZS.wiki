@@ -94,7 +94,7 @@ console.log(someVariable);
 
 ## Domácí úkol za 2 body
 - zadání: https://github.com/nvbach91/4IZ268-2025-2026-ZS/tree/master/www/nguv03/cv10x/homework
-- termín odevzdání do 31.12. 23:59:59
+- termín odevzdání do posledniho tydne vyuky
 - vypracovaný úkol nahrajte na server eso.vse.cz, aby byl dostupný přes odkaz https://eso.vse.cz/~xname/cv10/homework, tento odkaz napište do Pull Requestu
 - kód odevzdejte přes Pull Request - [návod](https://github.com/nvbach91/4IZ268-2025-2026-ZS/wiki/P-Postup-odevzdani-DU-pres-Pull-Request)
 
