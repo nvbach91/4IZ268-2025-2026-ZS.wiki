@@ -162,7 +162,7 @@ if ('geolocation' in navigator) {
   }); //API key for geomap: AIzaSyDidOy47JccQLTF3r1j1ssfhEkZF3_ec24
 }
 ```
-#### Web storage
+#### Browser storage
 - https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage 
   - Data (string only) stored in the sessionStorage will survive a page refresh.
 - https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage 
