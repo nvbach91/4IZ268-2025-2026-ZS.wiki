@@ -1,11 +1,10 @@
 ## Pokyny k SP1
   - Formulář pro návrh SP1 **https://forms.gle/j6tkHmtLjTccAJ2j7** - deadline = konec 6. výukového týdne (neděle)
   - Deadline pro odevzdání hotové semestrálky: konec 12. výukového týdne (neděle)
-  - Opravy do zkouškového období (do obhajoby)
   - Web musí být online pod odkazem https://eso.vse.cz/~xname/sp1/
   - Veškerý kód (HTML i CSS) musí být formátován a zvalidován před odevzdáním
   - **Odevzdání**: Odkazy ke všem souborům HTML a CSS vypište do vyhrazeného vlákna v [Issues (SP1)](https://github.com/nvbach91/4IZ268-2025-2026-ZS/issues)
-  - Pokud máte zájem pracovat na opravách a získat dodatečné body, založte si novou Issue s názvem **xname-sp1** a napište tam odkazy na novou verzi webu + co jste (ne)opravili, případně proč a jiné nejasnosti týkající se hodnocení
+  - Po odevzdání dostanete hodnocení společně s připomínkami, podle kterých lze práce opravit, viz Issue SP1 odevzdání. Pokud máte zájem pracovat na opravách a získat dodatečné body, založte si novou Issue s názvem **xname-sp1** a napište tam odkazy na novou verzi webu + co jste (ne)opravili, případně proč a jiné nejasnosti týkající se hodnocení
   - Hlavní požadavky viz http://4iz268.github.io/zakonceni/stranky/
   - Kritéria hodnocení viz tabulka:
 
