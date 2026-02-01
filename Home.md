@@ -45,9 +45,12 @@ Materiály viz menu vpravo
 - Body budou doplněny do InSISu až nakonci semestru - průběžně lze body najít v rámci docházky
 
 ## Základní nástroje pro vývoj webových stránek a aplikací
-- Webové prohlížeče
+- Webové prohlížeče (statistika viz Wikipedia)
 
-![image](https://github.com/user-attachments/assets/8d347aaa-bacb-4955-8a35-e6e2b527ec14)
+<img width="999" height="766" alt="image" src="https://github.com/user-attachments/assets/afb3fcca-afba-42e5-9746-f94da5899a03" />
+
+<img width="752" height="804" alt="image" src="https://github.com/user-attachments/assets/52425f93-12c9-48a8-b043-e8a46a29a454" />
+
 
 - Editor kódu
   - **[VS Code](https://code.visualstudio.com/)**
