@@ -34,7 +34,7 @@
 - Veškeré offline komunikace týkající se SP2 mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull Requestu - žádné e-maily nepište
 
 ## Průběh opravy 
-- Vyučující bude psát komentáře přímo do zdrojového kódu v rámci Pull Requestu, až bude práce v pokročilejším stavu
+- Vyučující bude psát komentáře přímo do zdrojového kódu v rámci Pull Requestu, až bude práce v pokročilejším stavu, zpravidla v den před obhajobou
 - Sledujte průběh opravy a případně zareagujte na podněty vyučujícího
 
 ## Pokračování ve vývoji a odevzdání dalších verzí nebo oprav
