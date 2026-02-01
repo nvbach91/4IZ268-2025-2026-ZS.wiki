@@ -14,7 +14,7 @@
 
 ## Termín pro odevzdání pilotní verze SP2 na GitHub
 - konec 13. výukového týdne (neděle)
-- tato verze by měla mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu
+- tato verze by měla mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu např. pro testování připojení k vybraným API službám
 - další verze se nahrávají přímo do stávajícího Branch / Pull Requestu podle návodu výše
 
 ## Termín pro odevzdání finální verze SP2 na GitHub
